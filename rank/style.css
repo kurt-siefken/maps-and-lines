@@ -1,5 +1,5 @@
     :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#101321;color:#f4f4fa}
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
+    *{box-sizing:border-box}body{margin:0;display:grid;place-items:center;padding:24px}
     main{width:min(100%,560px)}.eyebrow{color:#b4a3ff;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800}
     h1{font-size:clamp(1.5rem,7vw,2.5rem);letter-spacing:-.055em;line-height:1.05;margin:20px 0}
     p{color:#b6b9c9;line-height:1.5}.panel{background:#1b2031;border:1px solid #333a50;border-radius:22px;padding:22px;box-shadow:0 18px 60px #0004}
