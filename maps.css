@@ -83,6 +83,10 @@ background-color: #ffffff;
 }
 
 
+.sectiontitle a {
+padding: 0px !important;
+}
+
 .twine-stories {display: flex; justify-content: center;}
 .twine-stories img {max-width: 200px; margin-bottom: 20px; border-radius: 10px;}
 .twine-stories div {text-align: center; padding: 20px;}
